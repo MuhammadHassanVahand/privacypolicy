@@ -23,8 +23,20 @@
             color: #2d7ff9;
             margin-bottom: 0.5em;
         }
-        p {
+        h2 {
+            font-size: 1.2em;
+            margin: 1.6em 0 0.4em;
+        }
+        p, li {
             line-height: 1.7;
+        }
+        @media (max-width: 600px) {
+            body {
+                margin: 0.75em;
+            }
+            .container {
+                padding: 1.25em;
+            }
         }
         .contact {
             margin-top: 2em;
@@ -41,19 +53,71 @@
     <div class="container">
         <h1>Privacy Policy for Quizler</h1>
         <p>
-            Quizler does not collect, store, or share any personal information from users.
+            This policy covers the Quizler app (Quizler Quest) for Android, made by NexVora Soft. Quizler is a quiz game made for children, so we keep the information it uses to a minimum. This page is written for parents and guardians.
         </p>
+
+        <h2>In short</h2>
+        <ul>
+            <li>There is no account and no sign-up. We never ask for a real name, email address, phone number, age, photo or precise location.</li>
+            <li>Scores, stars, coins and stickers stay on the device.</li>
+            <li>The app shows ads from Google AdMob. They are requested as ads for children, are not personalised, and are limited to ads rated G.</li>
+            <li>Online multiplayer is optional. It shares a nickname, a picture and game answers with the other players. There is no chat.</li>
+            <li>We do not sell personal information.</li>
+        </ul>
+
+        <h2>Information kept on the device</h2>
         <p>
-            The app is designed solely to provide quiz-based entertainment and education. Users can access quizzes without creating an account or logging in. All data such as scores or progress remains on the user's device and is not transmitted anywhere.
+            Game progress, scores, settings, and the nickname and picture chosen for multiplayer are saved on the device. A random player number is also saved there, so a player can return to a game. Clearing the app's data or uninstalling the app removes them from the device.
         </p>
+
+        <h2>Multiplayer</h2>
         <p>
-            We do not use any third-party analytics or advertising services in this version of the app.
+            Playing with others needs a nickname of up to 14 letters. Please help your child choose a nickname that is not their real name.
         </p>
+        <ul>
+            <li><strong>Online:</strong> the nickname, chosen picture, random player number, answers, scores and the times of play are sent to Google Cloud Firestore, which runs the game room. Other players in the room can see the nickname, picture and scores. A new room is shown in the "Open rooms" list, where anyone playing online can see the host's nickname and join. The host can turn this off when creating the room, so that players need the room code.</li>
+            <li><strong>Nearby:</strong> the same game information is sent directly between devices on the same Wi-Fi or hotspot. It does not go to our online service.</li>
+        </ul>
+        <p>
+            An online room is deleted when the host closes it. If the host's app or connection stops suddenly, the room's information may stay on the server until it is removed. You can ask us to delete it.
+        </p>
+
+        <h2>Advertising</h2>
+        <p>
+            Ads are provided by Google AdMob. Every ad request is marked as child-directed. From version 1.7.0 (33), the app does not request the Android advertising ID permission. To show ads, measure them and prevent fraud, Google's ads software may automatically collect and share:
+        </p>
+        <ul>
+            <li>the IP address, which can be used to estimate a general location;</li>
+            <li>how the app and ads are used, such as app launches, taps and video views;</li>
+            <li>diagnostic information, such as crash logs and performance;</li>
+            <li>device identifiers, such as the app set ID.</li>
+        </ul>
+
+        <h2>Other services</h2>
+        <p>
+            Cloud Firestore also receives basic technical information, such as the device model and Android version. Google Play provides the app's update and rating prompts. Google encrypts the information its ads and Firestore software sends. You can read more here:
+        </p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+            <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+            <li><a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a></li>
+        </ul>
+
+        <h2>Parents' choices</h2>
+        <p>
+            The solo games work without the internet, so a child can play with no online rooms and no new ads being loaded. To ask what information we hold from your child's online play, or to have it deleted, email us with the nickname and the date and time of the game.
+        </p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+            If the app starts using information in a different way, we will update this page and the date below.
+        </p>
+
         <div class="contact">
             <strong>Contact:</strong> hassan12rehan@gmail.com
         </div>
         <div class="date">
-            <strong>Effective Date:</strong> July 5, 2025
+            <strong>Effective Date:</strong> December 30, 2026
         </div>
     </div>
 </body>
